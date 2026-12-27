@@ -3,7 +3,8 @@ const ALLOWED_MODELS = [
     "deepseek-v4-flash-free",
     "nemotron-3-ultra-free",
     "north-mini-code-free",
-    "mythomax"
+    "mythomax",
+    "big-pickle"
 ];
 
 const CORS = {
