@@ -1,7 +1,7 @@
 import "dotenv/config";
 import http from "http";
 
-const OPENCODE_URL = "https://opencode.ai/zen/v1/chat/completions";
+const OPENCODE_URL = "https://opencode.ai/inference/openai/v1/chat/completions";
 const CHUB_URL = "https://gateway.chub.ai/v1/chat/completions";
 const ALLOWED_MODELS = ["mimo-v2.5-free", "deepseek-v4-flash-free", "nemotron-3-ultra-free", "north-mini-code-free", "mythomax","big-pickle"];
 
